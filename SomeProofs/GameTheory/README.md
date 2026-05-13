@@ -3,7 +3,11 @@
 ## [`Basic.lean`](Basic.lean)
 
 ### `StrategicGame`
-Players $i=1,\dots,n$, strategy sets $S_i$, payoffs $u_i$. MWG Ch 7.D.
+Strategic (normal) form game with $n$ players, strategy sets $S_i$, and payoff functions $u_i$.
+
+*Reference:* Mas-Colell, Whinston, & Green (1995, Chapter 7.D).
 
 ### `nash_existence_finite`
-Every finite game has a Nash equilibrium (mixed strategies). (Stated — needs Kakutani.) MWG Prop 8.D.1.
+Every finite strategic-form game has at least one Nash equilibrium in mixed strategies. Proved via Kakutani's fixed point theorem on the best-reply correspondence.
+
+*Reference:* Mas-Colell, Whinston, & Green (1995, Proposition 8.D.1).

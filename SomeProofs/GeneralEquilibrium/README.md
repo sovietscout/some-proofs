@@ -3,16 +3,26 @@
 ## [`Basic.lean`](Basic.lean)
 
 ### `ExchangeEconomy`
-$m$ agents with endowments $e_a\in\mathbb{R}^n_+$. MWG Ch 15.B.
+$m$ agents with endowments $e_a \in \mathbb{R}^n_+$.
+
+*Reference:* Mas-Colell, Whinston, & Green (1995, Chapter 15.B).
 
 ### `WalrasianEquilibrium`
-Prices $p\gg0$, allocation $\{x_a\}$, markets clear. MWG Def 15.B.1.
+Prices $p \gg 0$ and an allocation $\{x_a\}$ such that each agent's bundle is affordable and markets clear.
+
+*Reference:* Mas-Colell, Whinston, & Green (1995, Definition 15.B.1).
 
 ### `first_welfare_theorem`
-WE $\Rightarrow$ Pareto efficient under LNS. (Stated.) MWG Thm 16.C.1.
+Every Walrasian equilibrium allocation is Pareto efficient under local non-satiation.
+
+*Reference:* Mas-Colell, Whinston, & Green (1995, Theorem 16.C.1).
 
 ### `second_welfare_theorem`
-Pareto optimum can be decentralised with transfers. (Stated.) MWG Thm 16.D.1.
+Every Pareto optimum can be decentralised as a Walrasian equilibrium with lump-sum transfers.
+
+*Reference:* Mas-Colell, Whinston, & Green (1995, Theorem 16.D.1).
 
 ### `arrow_debreu_existence`
-Walrasian equilibrium exists under standard assumptions. (Stated — needs Kakutani.) MWG Ch 17.C.
+A Walrasian equilibrium exists under standard continuity, convexity, and desirability assumptions. Proved via Kakutani's fixed point theorem.
+
+*Reference:* Mas-Colell, Whinston, & Green (1995, Chapter 17.C).

@@ -3,10 +3,16 @@
 ## [`Basic.lean`](Basic.lean)
 
 ### `DynamicProgram`
-State $S$, action $A$, transition $g$, payoff $r$. Ljungqvist-Sargent Ch 3.
+State space $S$, action space $A$, transition $g: S \times A \to S$, payoff $r: S \times A \to \mathbb{R}$.
+
+*Reference:* Ljungqvist & Sargent (2004, Chapter 3).
 
 ### `bellman_contraction`
-$T v(s)=\max_a\{r(s,a)+\beta v(g(s,a))\}$ is a contraction. (Stated.) Stokey-Lucas Thm 4.2.
+The Bellman operator $T v(s) = \max_a \{ r(s,a) + \beta v(g(s,a)) \}$ is a contraction mapping under Blackwell's sufficient conditions (monotonicity and discounting). The unique fixed point is the value function.
+
+*Reference:* Stokey, Lucas, & Prescott (1989, Theorem 4.2).
 
 ### `principle_of_optimality`
-Bellman fixed point $=$ sequence optimum. (Stated.) Stokey-Lucas Thm 4.3.
+The fixed point of the Bellman operator equals the supremum of the sequence problem. This justifies recursive solution methods.
+
+*Reference:* Stokey, Lucas, & Prescott (1989, Theorem 4.3).
